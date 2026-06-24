@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube 캡처 도구",
+  "version": "1.0",
+  "description": "YouTube 영상을 지정 간격으로 캡처합니다",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "YouTube 캡처 시작"
+  }
+}
